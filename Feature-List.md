@@ -5,7 +5,7 @@
 * Users can sign up, login, and logout.
 * Users can use a demo login to try the site.
 * Users can't use certain features without logging in.
-* Logged in and logged out users are directed to the splash page.
+* Logged in and logged out users are directed to the homepage.
 
 ## City
 * All users can view city's page.
