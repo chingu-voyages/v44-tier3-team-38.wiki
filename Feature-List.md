@@ -18,7 +18,7 @@
 * All users can search for activity/restaurants recommendations.
 * All users can enjoy search autocomplete.
 
-### Activity/Restaurants Recommendations 
+### Recommendations 
 * All users can see pictures for the activity suggestions.
 * Activity/restaurants recommendations be showed in the map.
 * Logged in user can add, edit, and delete recommendations from day trip planner.
